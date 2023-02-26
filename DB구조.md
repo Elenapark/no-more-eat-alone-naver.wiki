@@ -11,7 +11,7 @@ store-smaple // main page 요청을 위해 따로 분리
 
 ## 하위 문서
 
-- Doc Store
+- `Doc` Store
 ```ts
 type Store = {
     name: string;
